@@ -41,7 +41,7 @@ export function Overlay() {
             </header>
 
             {/* Main Panel */}
-            <div className={clsx(
+            <div data-ui className={clsx(
                 "absolute transition-all duration-500 ease-out pointer-events-auto",
                 // Desktop positioning
                 "md:top-1/2 md:right-0 md:-translate-y-1/2 md:w-full md:max-w-md md:p-8",
@@ -120,7 +120,7 @@ export function Overlay() {
 
             {/* Footer / Controls hint */}
             <footer className="text-white/50 text-xs pointer-events-auto hidden md:block">
-                <p>WASD to drive • Scroll to accelerate</p>
+                <p>W / S or ↑ / ↓ to drive • Scroll to accelerate</p>
             </footer>
         </div>
     );

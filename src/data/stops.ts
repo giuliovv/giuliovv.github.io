@@ -65,15 +65,30 @@ export const stops: Stop[] = [
         tags: ["research", "robotics", "docker"]
     },
     {
-        year: "Now",
+        year: "2024",
         title: "On the main straight",
         position: [-20, 0, 20],
         short: "Software/Data Engineer at Amazon London",
         details: [
-            "Owning large-scale data systems",
-            "Building infra, migrations to Spark 3 / CDK",
-            "Thinking about what the next lap looks like"
+            "Owned large-scale data systems",
+            "Built infra and migrations to Spark 3 / CDK"
         ],
         tags: ["work", "spark", "cdk", "aws"]
+    },
+    {
+        year: "2026",
+        title: "Managing the risk",
+        position: [-26, 0, -2],
+        short: "Worked on Risk at Stripe",
+        details: [],
+        tags: ["work", "risk", "payments"]
+    },
+    {
+        year: "2027",
+        title: "Next lap: back to autonomy",
+        position: [-14, 0, -20],
+        short: "Simulation for autonomous cars at Wayve",
+        details: [],
+        tags: ["work", "simulation", "autonomous-driving"]
     }
 ];
